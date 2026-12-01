@@ -2,17 +2,17 @@
 
 ## Édito
 
-On se rapproche des fêtes de fin d'années. C'est l'heure ou les gros jeux sortes mais c'est aussi l'heure de faire des cadeaux !
+On se rapproche des fêtes de fin d'année. C'est l'heure où les gros jeux sortent mais c'est aussi l'heure de faire des cadeaux !
 
 ## Vie locale
 
 02 novembre :  
-Beaucoup de personnes.  
+Beaucoup de joueurs prédent
 Une table de Nucleum s'est lancée sur deux séances.  
-Une table de Mythologies ramenée par Jérôme.  
-Nous, on était 6 pour une partie de Betrayal at Baldur's Gate.
+Une table de Mythologies ramené par Jérôme.  
+J'étais était à une table de 6 pour une partie de Betrayal at Baldur's Gate.
 
-AJG est apparu dans le dans le Gières Info pour le forum des asso!
+AJG est apparu dans le Gières Info pour le forum des assos!
 ![gieres_info](gieres_info.jpg)
 
 09 novembre :  
@@ -71,3 +71,5 @@ Il faut aller dans les différents chapitres, mais je trouve ces avis pertinents
 
 
 ## Conclusion
+
+J'espère que vos cadeaux sont bientôt prêts ! En espérant vous avoir donné quelques idées ! 
